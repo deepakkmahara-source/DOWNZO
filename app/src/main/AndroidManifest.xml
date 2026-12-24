@@ -6,6 +6,7 @@
     <application
         android:extractNativeLibs="true"
         android:requestLegacyExternalStorage="true"
+        android:icon="@drawable/ic_launcher"
         android:label="Downzo"
         android:theme="@android:style/Theme.Material.Light.NoActionBar">
 
